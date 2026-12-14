@@ -26,8 +26,6 @@
     var y = window.scrollY;
     if (header) {
       header.classList.toggle('is-stuck', y > 40);
-      if (y > 320 && y > lastY + 6) header.classList.add('is-hidden');
-      else if (y < lastY - 6 || y < 320) header.classList.remove('is-hidden');
     }
     if (progress) {
       var h = document.documentElement.scrollHeight - window.innerHeight;
